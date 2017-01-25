@@ -19,7 +19,7 @@ THHT_INPUT="input.htc"
 ```
 已经废弃，和算例相关的设置将通过 输入文件来进行设置，对应输入文件的 INPUT
 
-输入文件中的 THHT_INPUT 的优先级更高
+输入文件中的 INPUT 的优先级更高
 
 ## THHT_LOCAL_DEBUG
 ```
@@ -37,5 +37,6 @@ THHT_RUN_LEVEL=1
 默认 ： 0 ， 通过文件来提交任务，即目前已实现的模式
        1 ， 流式作业，即收到退出命令才会退出，文件提交完后不会结束。 
 
-
+## THHT_SAFTY_EXIT 和 THHT_EXEC_C
+暂时用于退出检查，能处理 SIGSTOP 后会废弃
 
