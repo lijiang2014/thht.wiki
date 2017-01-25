@@ -18,6 +18,9 @@ thht 的代码所在，目前还比较混乱，下个版本会整理为 pyton_pa
 THHT_INPUT="input.htc"
 ```
 已经废弃，和算例相关的设置将通过 输入文件来进行设置，对应输入文件的 INPUT
+
+输入文件中的 THHT_INPUT 的优先级更高
+
 ## THHT_LOCAL_DEBUG
 ```
 THHT_LOCAL_DEBUG=Yes
